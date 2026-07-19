@@ -50,6 +50,8 @@ python app.py
 
 ## Screenshot
 
+<img width="499" height="970" alt="image" src="https://github.com/user-attachments/assets/5722e9ed-210f-435f-9056-1165d8418b16" />
+
 ## About
 
 **Flashcards** is a desktop application for learning English vocabulary with flashcards. Users can view hints and translations, mark words as known or unknown, and track their learning progress.The project is built with **Python** and **Tkinter**, using **object-oriented programming (OOP)** with the UI and application logic separeted into different modules.
