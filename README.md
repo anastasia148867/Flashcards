@@ -51,6 +51,8 @@ python app.py
 ## Screenshot
 
 <img width="499" height="970" alt="image" src="https://github.com/user-attachments/assets/5722e9ed-210f-435f-9056-1165d8418b16" />
+<img width="1047" height="884" alt="image" src="https://github.com/user-attachments/assets/37b049ab-1456-4bf8-98fc-259032faa111" />
+
 
 ## About
 
