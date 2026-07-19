@@ -14,7 +14,6 @@ A desktop application for learning English vocabulary with flashcards.
 ## Tech Stack
 - Python
 - Tkinter
-- Object-Oriented Programming (OOP)
 
 ## Project Structure
 
